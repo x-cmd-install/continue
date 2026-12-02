@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.0.0-vscode"
   latestRelease: "v2.0.0-vscode"
   latestPrerelease: "v2.1.0-vscode"
-  collectedAt: 2026-12-01T18:33:10Z
+  collectedAt: 2026-12-02T22:29:40Z
 timeline:
   created: 2023-05-24
   lastCommit: 2026-07-21
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-06-19
   lastPrerelease: 2026-06-19
 popularity:
-  star: 36598
+  star: 36605
   watcher: 163
-  fork: 5603
+  fork: 5604
   release: 827
   contributor: 463
-  pullRequest: 6059
-  issue: 6771
+  pullRequest: 6061
+  issue: 6778
 language:
   TypeScript: 8887578
   JavaScript: 821369
@@ -44,63 +44,63 @@ language:
 totalBytes: 10625441
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 0
-    openPR: 41
+    openPR: 40
     closedIssue: 0
-    openIssue: 26
+    openIssue: 33
     commit: 0
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 0
-    openPR: 99
+    openPR: 100
     closedIssue: 2
-    openIssue: 65
+    openIssue: 71
     commit: 0
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 0
-    openPR: 160
+    openPR: 161
     closedIssue: 7
-    openIssue: 97
+    openIssue: 103
     commit: 0
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 5
     mergedPR: 11
-    openPR: 388
-    closedIssue: 267
-    openIssue: 146
+    openPR: 387
+    closedIssue: 266
+    openIssue: 150
     commit: 21
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 100
-    mergedPR: 431
-    openPR: 595
-    closedIssue: 2506
-    openIssue: 159
+    mergedPR: 429
+    openPR: 597
+    closedIssue: 2509
+    openIssue: 162
     commit: 1170
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
-    mergedPR: 2865
-    openPR: 595
-    closedIssue: 4661
-    openIssue: 249
-    commit: 12605
+    mergedPR: 2857
+    openPR: 597
+    closedIssue: 4659
+    openIssue: 251
+    commit: 12557
 total:
   release: 827
   mergedPR: 4078
-  openPR: 595
-  closedIssue: 6507
-  openIssue: 264
+  openPR: 597
+  closedIssue: 6511
+  openIssue: 267
   commit: 21569
 ---
 path: /home/runner/.x-repo/github.com/continuedev/continue
-collectedAt: 2026-12-01T18:34:30Z
+collectedAt: 2026-12-02T22:30:18Z
 loc:
   Json:
     code: 235388
