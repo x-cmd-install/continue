@@ -43,13 +43,13 @@
   "body": null,
   "reactions": {
     "url": "https://api.github.com/repos/continuedev/continue/releases/341701613/reactions",
-    "total_count": 15,
-    "+1": 10,
+    "total_count": 18,
+    "+1": 11,
     "-1": 0,
-    "laugh": 1,
+    "laugh": 2,
     "hooray": 0,
     "confused": 0,
-    "heart": 4,
+    "heart": 5,
     "rocket": 0,
     "eyes": 0
   }
